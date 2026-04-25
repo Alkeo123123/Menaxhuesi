@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "367511843206",
+    "project_id": "menaxhim-shkolle",
+    "storage_bucket": "menaxhim-shkolle.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:367511843206:android:95884d464043aae5bf7c07",
+        "android_client_info": {
+          "package_name": "com.example.menaxhim_shkollor"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBm8oEvFcXlld2iTl-b0oUotStxtwxUR1U"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
